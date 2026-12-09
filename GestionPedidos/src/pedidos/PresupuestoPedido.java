@@ -9,5 +9,7 @@ public class PresupuestoPedido {
         return subtotal * porcentaje / 100.0;
     }
 
-    
+    public double calcularTotal(double subtotal, double descuento) {
+        return subtotal - descuento;
+    }
 }
